@@ -1,0 +1,32 @@
+{
+  "stage": "Stage 6 - Feature Engineering",
+  "total_feature_rows": 770,
+  "total_columns": 51,
+  "target_variable": "target_next_month_velocity",
+  "lag_and_rolling_features": [
+    "velocity_1m_lag",
+    "velocity_3m_lag",
+    "nsr_1m_lag",
+    "velocity_lag1",
+    "velocity_lag2",
+    "velocity_lag3",
+    "nsr_lag1",
+    "nsr_lag2",
+    "vader_lag1",
+    "velocity_roll_mean_3m",
+    "velocity_roll_std_3m",
+    "nsr_roll_mean_3m"
+  ],
+  "hardware_spec_features": [
+    "price_inr",
+    "rating_score",
+    "ram_gb",
+    "storage_gb",
+    "has_5g",
+    "display_inches",
+    "refresh_rate_hz",
+    "battery_mah"
+  ],
+  "missing_values_in_matrix": 8602,
+  "unique_models_in_matrix": 22
+}

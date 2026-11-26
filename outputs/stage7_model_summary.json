@@ -1,0 +1,41 @@
+{
+  "stage": "Stage 7 - Demand Forecasting Models",
+  "total_samples": 770,
+  "train_samples": 616,
+  "test_samples": 154,
+  "target_variable": "target_next_month_velocity",
+  "features_count": 19,
+  "model_performance_comparison": {
+    "Baseline_Naive_Lag1": {
+      "MAE": 10.23,
+      "RMSE": 12.72,
+      "MAPE_pct": 19.51,
+      "R2_Score": 0.4013
+    },
+    "Ridge_Regression": {
+      "MAE": 8.16,
+      "RMSE": 10.78,
+      "MAPE_pct": 16.18,
+      "R2_Score": 0.5696
+    },
+    "Random_Forest": {
+      "MAE": 8.0,
+      "RMSE": 10.76,
+      "MAPE_pct": 16.14,
+      "R2_Score": 0.5714
+    },
+    "Gradient_Boosting": {
+      "MAE": 8.03,
+      "RMSE": 10.71,
+      "MAPE_pct": 16.1,
+      "R2_Score": 0.5757
+    }
+  },
+  "best_model_selected": "Random_Forest",
+  "best_model_metrics": {
+    "MAE": 8.0,
+    "RMSE": 10.76,
+    "MAPE_pct": 16.14,
+    "R2_Score": 0.5714
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "stage": "Stage 8 - Model Evaluation",
+  "evaluated_model_name": "Random_Forest",
+  "overall_metrics": {
+    "MAE": 8.0,
+    "RMSE": 10.76,
+    "MAPE_pct": 16.14,
+    "R2_Score": 0.5714
+  },
+  "top_5_features": [
+    {
+      "feature": "velocity_roll_mean_3m",
+      "importance": 0.4691570410207626
+    },
+    {
+      "feature": "monthly_review_velocity",
+      "importance": 0.23089221654685102
+    },
+    {
+      "feature": "nsr_roll_mean_3m",
+      "importance": 0.025036186073709863
+    },
+    {
+      "feature": "velocity_lag2",
+      "importance": 0.02335830304039328
+    },
+    {
+      "feature": "velocity_lag1",
+      "importance": 0.02252944602440984
+    }
+  ],
+  "brand_error_breakdown": [
+    {
+      "brand": "APPLE",
+      "sample_count": 28.0,
+      "mae": 7.12,
+      "rmse": 10.14
+    },
+    {
+      "brand": "GOOGLE",
+      "sample_count": 21.0,
+      "mae": 8.5,
+      "rmse": 11.65
+    },
+    {
+      "brand": "MOTOROLA",
+      "sample_count": 21.0,
+      "mae": 8.05,
+      "rmse": 11.04
+    },
+    {
+      "brand": "ONEPLUS",
+      "sample_count": 21.0,
+      "mae": 7.19,
+      "rmse": 9.45
+    },
+    {
+      "brand": "REALME",
+      "sample_count": 14.0,
+      "mae": 8.19,
+      "rmse": 10.4
+    },
+    {
+      "brand": "SAMSUNG",
+      "sample_count": 28.0,
+      "mae": 9.13,
+      "rmse": 11.43
+    },
+    {
+      "brand": "XIAOMI",
+      "sample_count": 21.0,
+      "mae": 7.79,
+      "rmse": 10.91
+    }
+  ],
+  "generated_figures": [
+    "outputs/figures/feature_importances.png",
+    "outputs/figures/actual_vs_predicted.png",
+    "outputs/figures/residual_distribution.png"
+  ]
+}

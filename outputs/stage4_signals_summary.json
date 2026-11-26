@@ -1,0 +1,17 @@
+{
+  "stage": "Stage 4 - Consumer & Social Signal Extraction",
+  "total_signal_buckets_created": 814,
+  "unique_models_tracked": 22,
+  "time_period_range": {
+    "start_period": "2022-10",
+    "end_period": "2025-10",
+    "total_months_spanned": 37
+  },
+  "monthly_review_velocity_stats": {
+    "min": 15,
+    "max": 125,
+    "mean": 61.42506142506142
+  },
+  "overall_net_sentiment_ratio_mean": 0.3529390663390664,
+  "overall_avg_vader_compound_mean": 0.4122625307125307
+}

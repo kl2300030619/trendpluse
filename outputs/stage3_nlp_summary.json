@@ -1,0 +1,29 @@
+{
+  "stage": "Stage 3 - NLP / Sentiment Analysis",
+  "total_reviews_analyzed": 50000,
+  "unique_review_texts": 110,
+  "pre_labeled_sentiment_distribution": {
+    "Positive": 27540,
+    "Neutral": 12549,
+    "Negative": 9911
+  },
+  "vader_predicted_sentiment_distribution": {
+    "Positive": 37891,
+    "Negative": 9010,
+    "Neutral": 3099
+  },
+  "model_validation": {
+    "accuracy_pct": 69.68,
+    "f1_score_macro": 0.544
+  },
+  "average_aspect_ratings": {
+    "battery_life_rating": 2.718,
+    "camera_rating": 2.71764,
+    "performance_rating": 2.71962,
+    "design_rating": 2.71396,
+    "display_rating": 2.72128
+  },
+  "vader_compound_mean": 0.41202459,
+  "vader_compound_min": -0.7841,
+  "vader_compound_max": 0.9117
+}
